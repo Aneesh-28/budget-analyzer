@@ -1,0 +1,12 @@
+# Compiled class files
+*.class
+out/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Ignore your data file so you don't push personal budget info!
+data/budget.dat
